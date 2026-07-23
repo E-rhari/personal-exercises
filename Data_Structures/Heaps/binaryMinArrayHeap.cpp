@@ -44,11 +44,12 @@ private:
         if(values[right]<values[left])
             smallestChild = values[right];
 
-        if(values[index].priority > values[smallestChild.priority])
+        if(values[index].priority > values[smallestChild.priority]){
             Node tmp = values[index];
             values[index] = values[smallestChild];
             values[smallestChild] = tmp;
             goDown(smallestChild); 
+        }
     }
 
 public:
